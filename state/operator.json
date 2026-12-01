@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "lastCycleAt": "2026-11-27T15:57:48.689Z",
-  "lastSuccessfulCycleAt": "2026-11-27T15:57:49.569Z",
+  "lastCycleAt": "2026-12-01T03:37:26.234Z",
+  "lastSuccessfulCycleAt": "2026-12-01T03:37:27.164Z",
   "consecutiveFailures": 0,
-  "publishedThisMonth": 5,
+  "publishedThisMonth": 1,
   "remote": {
     "enabled": true,
     "execution": "github-hosted",
@@ -16,8 +16,8 @@
   "api": {
     "model": "gpt-5.6-terra",
     "monthlyBudgetUsd": 10,
-    "estimatedSpendUsd": 0.536842,
-    "budgetMonth": "2026-11",
+    "estimatedSpendUsd": 0,
+    "budgetMonth": "2026-12",
     "maxDraftsPerCycle": 1,
     "maxReservedCostPerCycleUsd": 0.25,
     "enabled": true,

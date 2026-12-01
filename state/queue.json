@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-01T03:37:25.921Z",
   "items": [
     {
       "id": "qr-code-scam-check",
@@ -360,6 +360,30 @@
       "reason": "Research privacy of existing calendar sharing and pending invitations. Distinct from spam removal; merge if a new page would overlap. Verify each permission tier and personal/managed-account limits with fresh primary sources.",
       "publishedSlug": "shared-calendar-privacy",
       "completedAt": "2026-11-28"
+    },
+    {
+      "id": "google-drive-sharing-review",
+      "pillar": "safer-defaults",
+      "workingTitle": "Who Can Open Your Google Drive Link? Check Before You Send",
+      "readerQuestion": "How do I check who can open a shared file?",
+      "priority": 76,
+      "status": "published",
+      "publishedSlug": "google-drive-sharing-review",
+      "publishedAt": "2026-12-01",
+      "reason": "Published from current Drive sharing and recipient-access documentation. Legacy stop-sharing URL redirects to the current sharing page and was not counted as an independent source."
+    },
+    {
+      "id": "google-session-review",
+      "pillar": "account-safety",
+      "workingTitle": "Review account devices after an unfamiliar sign-in",
+      "readerQuestion": "Which Google sessions should I sign out after an unfamiliar alert?",
+      "priority": 72,
+      "status": "idea",
+      "sourceSeeds": [
+        "https://support.google.com/accounts/answer/3067630?hl=en",
+        "https://support.google.com/accounts/answer/6294825?hl=en"
+      ],
+      "reason": "Research a material update to new-sign-in-alert, not a separate overlapping page. Verify device/session distinctions and remote sign-out limits using fresh Google primary sources; merge if supported."
     }
   ]
 }
