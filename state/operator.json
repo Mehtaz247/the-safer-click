@@ -16,7 +16,7 @@
   "api": {
     "model": "gpt-5.6-terra",
     "monthlyBudgetUsd": 10,
-    "estimatedSpendUsd": 0,
+    "estimatedSpendUsd": 0.03131,
     "budgetMonth": "2026-12",
     "maxDraftsPerCycle": 1,
     "maxReservedCostPerCycleUsd": 0.25,
@@ -30,7 +30,7 @@
     "allowCredentialWrites": false,
     "allowPaidPromotion": false
   },
-  "lastRemoteAttemptAt": "2026-11-28T13:16:23.364Z",
-  "lastRemoteDecisionAt": "2026-11-28T13:16:23.364Z",
-  "lastRemoteResponseId": "resp_0acfe03a28aef95c016b0ad42a6eec87d0821653c74afb9375"
+  "lastRemoteAttemptAt": "2026-12-01T22:51:47.574Z",
+  "lastRemoteDecisionAt": "2026-12-01T22:51:47.574Z",
+  "lastRemoteResponseId": "resp_0f4aeb3b0e4d3cca016b0f4f86472487d2aeb396ec1f821ce7"
 }
