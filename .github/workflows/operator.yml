@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -70,9 +70,17 @@ jobs:
       - name: Deploy to GitHub Pages
         if: steps.commit.outcome == 'success' && steps.changes.outputs.changed == 'true'
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before bounded deployment retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 10
+      - name: Retry GitHub Pages deployment once
+        if: steps.deployment.outcome == 'failure'
+        id: deployment_retry
         uses: actions/deploy-pages@v4
       - name: Verify public publication
-        if: steps.deployment.outcome == 'success'
+        if: steps.deployment.outcome == 'success' || steps.deployment_retry.outcome == 'success'
         run: |
           curl --fail --location --retry 5 --retry-delay 5 --max-time 30 https://mehtaz247.github.io/the-safer-click/
           curl --fail --location --retry 5 --retry-delay 5 --max-time 30 https://mehtaz247.github.io/the-safer-click/feed.xml
