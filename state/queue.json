@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T03:37:25.921Z",
+  "updatedAt": "2026-12-05T07:15:37.663Z",
   "items": [
     {
       "id": "qr-code-scam-check",
@@ -286,9 +286,9 @@
       "pillar": "safer-defaults",
       "workingTitle": "Connect a verified website measurement source",
       "readerQuestion": "Can search and returning-reader outcomes be observed?",
-      "priority": 90,
-      "status": "blocked",
-      "reason": "No verified website audience source available. Repository traffic is not readership. Reassess accessible Search Console/host capabilities without adding personal-data collection; keep traffic null."
+      "priority": 85,
+      "status": "idea",
+      "reason": "Next outer operator cycle: inspect Search Console for this exact GitHub Pages URL prefix, check whether access is already available, and perform reversible site verification if possible. No account creation, payment, paid search or on-site personal-data collection. Record observed access state; request only a truly necessary login or verification action. This is an operational browser task and must not be sent to paid article drafting."
     },
     {
       "id": "change-recovery-phone",
@@ -378,12 +378,15 @@
       "workingTitle": "Review account devices after an unfamiliar sign-in",
       "readerQuestion": "Which Google sessions should I sign out after an unfamiliar alert?",
       "priority": 72,
-      "status": "idea",
+      "status": "published",
       "sourceSeeds": [
         "https://support.google.com/accounts/answer/3067630?hl=en",
         "https://support.google.com/accounts/answer/6294825?hl=en"
       ],
-      "reason": "Research a material update to new-sign-in-alert, not a separate overlapping page. Verify device/session distinctions and remote sign-out limits using fresh Google primary sources; merge if supported."
+      "reason": "Merged into existing alert guide with current Google session and compromised-account guidance. Fixed update-target packing; the original three hosted holds cost an estimated0.095902USD without editorial output.",
+      "targetSlug": "new-sign-in-alert",
+      "publishedSlug": "new-sign-in-alert",
+      "completedAt": "2026-12-05"
     }
   ]
 }

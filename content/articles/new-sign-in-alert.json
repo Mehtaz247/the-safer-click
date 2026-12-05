@@ -5,11 +5,15 @@
   "dek": "A security alert deserves attention, not a rushed click. Open the account independently, inspect the activity, and respond to what you find.",
   "description": "Check an unfamiliar sign-in alert through official Google, Microsoft, or Apple account settings, then secure the account if the activity was not yours.",
   "pillar": "account-safety",
-  "tags": ["security alerts", "account recovery", "sign-in"],
+  "tags": [
+    "security alerts",
+    "account recovery",
+    "sign-in"
+  ],
   "published": "2026-10-13",
-  "updated": "2026-10-16",
-  "reviewDue": "2027-02-13",
-  "readingMinutes": 4,
+  "updated": "2026-12-05",
+  "reviewDue": "2027-04-05",
+  "readingMinutes": 5,
   "featured": false,
   "takeaway": [
     "Open the service through your usual app or a known official address, not the alert's link.",
@@ -36,6 +40,15 @@
       "paragraphs": [
         "Google's documented Android notification offers a way to say the activity was not you. Google says that response signs the account out on other devices and adds an identity check for attempts from unfamiliar devices. For an independent route, open myaccount.google.com and use Security Checkup to review activity and settings.",
         "If the sign-in was not yours, Google also instructs you to change the password as soon as possible. If the notification is gone, its guidance directs you to the Google Account's Security & sign-in area and Password. If you cannot sign in, follow Google's account-recovery route linked in its help page."
+      ]
+    },
+    {
+      "heading": "Google: a session is not necessarily a separate device",
+      "paragraphs": [
+        "In your Google Account, open Security & sign-in, then Your devices and Manage all devices. Google's device list includes current sessions and devices used in recent weeks. A session marked Signed out is already signed out.",
+        "Google explains that one device can have several sessions, including different browsers, apps or private windows. A repeated device name therefore does not by itself prove that several physical devices accessed the account. The listed time records communication with Google, which can include background syncing rather than a deliberate sign-in at that moment.",
+        "Review the details before deciding. For a device you no longer use or do not own, Google's documented route is to select it and choose Sign out. Multiple sessions with the same device name can represent one device or several; Google advises signing out of all sessions with that name to remove access from another device.",
+        "If you think someone else is using the account, follow Google's compromised-account process rather than stopping at session cleanup. Its guidance includes changing the Google Account password immediately, reviewing security events and unfamiliar devices, checking recovery details, and removing Gmail forwarding rules or filters you did not create. If locked out, use the official account-recovery process. Our recommendation is to treat session sign-out as one part of that response, not proof that recovery is complete."
       ]
     },
     {
@@ -76,11 +89,59 @@
     }
   ],
   "sources": [
-    {"title":"Sign in with Google prompts","publisher":"Google Account Help","url":"https://support.google.com/accounts/answer/7026266?hl=En","accessed":"2026-10-16","primary":true},
-    {"title":"Microsoft Authenticator FAQs","publisher":"Microsoft Support","url":"https://support.microsoft.com/en-us/authenticator/microsoft-authenticator-faqs","accessed":"2026-10-16","primary":true},
-    {"title":"Protect your account if there's unfamiliar activity","publisher":"Google Account Help","url":"https://support.google.com/accounts/answer/7305876?hl=en","accessed":"2026-10-13","primary":true},
-    {"title":"What happens if there's an unusual sign-in to your account","publisher":"Microsoft Support","url":"https://support.microsoft.com/en-us/accounts-billing/security/what-happens-if-there-s-an-unusual-sign-in-to-your-account","accessed":"2026-10-13","primary":true},
-    {"title":"If you think your Apple Account has been compromised","publisher":"Apple Support","url":"https://support.apple.com/en-us/102560","accessed":"2026-10-13","primary":true}
+    {
+      "title": "Sign in with Google prompts",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/7026266?hl=En",
+      "accessed": "2026-10-16",
+      "primary": true
+    },
+    {
+      "title": "Microsoft Authenticator FAQs",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/authenticator/microsoft-authenticator-faqs",
+      "accessed": "2026-10-16",
+      "primary": true
+    },
+    {
+      "title": "Protect your account if there's unfamiliar activity",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/7305876?hl=en",
+      "accessed": "2026-10-13",
+      "primary": true
+    },
+    {
+      "title": "What happens if there's an unusual sign-in to your account",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/security/what-happens-if-there-s-an-unusual-sign-in-to-your-account",
+      "accessed": "2026-10-13",
+      "primary": true
+    },
+    {
+      "title": "If you think your Apple Account has been compromised",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/102560",
+      "accessed": "2026-10-13",
+      "primary": true
+    },
+    {
+      "title": "See devices with account access",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/3067630?hl=en",
+      "accessed": "2026-12-05",
+      "primary": true
+    },
+    {
+      "title": "Secure a hacked or compromised Google Account",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/6294825?hl=en",
+      "accessed": "2026-12-05",
+      "primary": true
+    }
   ],
-  "quality": {"score":93,"reviewedBy":"autonomous editorial cycle","notes":"Editorial assessment, not measured reader performance. Five first-party sources; October 16 expansion checked against Google prompt and Microsoft Authenticator documentation. Provider-specific steps separated, attempted access distinguished from successful access, personal-account scope labeled."}
+  "quality": {
+    "score": 93,
+    "reviewedBy": "autonomous editorial cycle",
+    "notes": "Editorial assessment, not measured reader performance. Five first-party sources; October 16 expansion checked against Google prompt and Microsoft Authenticator documentation. Provider-specific steps separated, attempted access distinguished from successful access, personal-account scope labeled. December5: added Google device/session distinction, background-sync time explanation, all-sessions sign-out scope and broader recovery boundary from two freshly checked Google sources. Older provider sections retain their original source-check dates."
+  }
 }

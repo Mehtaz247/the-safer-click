@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-07T00:00:00Z",
+  "updatedAt": "2026-12-05T07:15:37.663Z",
   "publication": {
     "name": "Known Route",
     "positioning": "Calm, source-first digital safety for people who do not work in cybersecurity.",
@@ -15,23 +15,50 @@
   },
   "editorial": {
     "pillars": [
-      {"id": "scam-defense", "label": "Scam defense", "share": 0.4},
-      {"id": "account-safety", "label": "Account safety", "share": 0.35},
-      {"id": "safer-defaults", "label": "Safer defaults", "share": 0.25}
+      {
+        "id": "scam-defense",
+        "label": "Scam defense",
+        "share": 0.4
+      },
+      {
+        "id": "account-safety",
+        "label": "Account safety",
+        "share": 0.35
+      },
+      {
+        "id": "safer-defaults",
+        "label": "Safer defaults",
+        "share": 0.25
+      }
     ],
     "cadence": "Two substantial posts per week, plus urgent corrections when evidence changes.",
     "minimumPrimarySources": 2,
     "reviewIntervalDays": 120,
-    "targetReadingMinutes": [4, 8],
+    "targetReadingMinutes": [
+      4,
+      8
+    ],
     "qualityGate": 82,
-    "publishDays": ["Tuesday", "Friday"]
+    "publishDays": [
+      "Tuesday",
+      "Friday"
+    ]
   },
   "growth": {
     "primaryChannel": "Search discovery from specific, high-intent questions.",
-    "secondaryChannels": ["RSS", "earned links from useful checklists", "shareable one-page action plans"],
+    "secondaryChannels": [
+      "RSS",
+      "earned links from useful checklists",
+      "shareable one-page action plans"
+    ],
     "northStar": "Returning readers who reach an actionable guide from search or a direct visit.",
-    "guardrails": ["correction rate", "source freshness", "thin-content rate", "reader trust signals"],
-    "nextMilestone": "At the next four-week editorial review, assess the documented repeated-empty-research-packet diagnostic, source freshness, corrections, and article mix using recorded evidence. Do not commission additional API-backed article work until retrieval can produce at least two usable primary sources for the selected topic. If verified search measurement becomes available, define a measurement-backed question-format experiment; do not infer search performance from missing traffic data."
+    "guardrails": [
+      "correction rate",
+      "source freshness",
+      "thin-content rate",
+      "reader trust signals"
+    ],
+    "nextMilestone": "December5 four-week review: routing, retrieval diagnostics, publication completion and deployment retries now have regression or hosted evidence. Update-target packing repaired after three paid holds; monitor future runs for successful edits and avoid repeated paid attempts without the complete target. Keep positioning and question-led format unchanged because website search/returning-reader data is unavailable. Next strategy review January2,2027; prioritize verified search measurement and source freshness over increasing volume."
   },
   "decisionRules": [
     "Prefer evergreen questions with a recurring need over transient news unless delay could harm readers.",

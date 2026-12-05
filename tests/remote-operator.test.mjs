@@ -17,6 +17,16 @@ import { access, rm } from "node:fs/promises";
 import path from "node:path";
 import { root } from "../engine/lib.mjs";
 
+test("update context reserves the complete selected article before optional files", async () => {
+  const {collectFiles} = await import("../ops/remote-operator.mjs");
+  const {readFile} = await import("node:fs/promises");
+  const files = await collectFiles({targetSlug:"new-sign-in-alert"});
+  assert.equal(files["content/articles/new-sign-in-alert.json"], await readFile(`${root}/content/articles/new-sign-in-alert.json`,"utf8"));
+  assert.ok(files["engine/validate.mjs"]);
+  assert.ok(files["EDITORIAL_POLICY.md"]);
+  assert.ok(Object.values(files).reduce((size,content)=>size+content.length,0)<=32_000);
+});
+
 test("editorial completion closes the selected queue item and reconciles article counts atomically", async () => {
   const { finalizeEditorialDecision } = await import("../engine/remote-operator-lib.mjs");
   assert.equal(typeof finalizeEditorialDecision, "function");

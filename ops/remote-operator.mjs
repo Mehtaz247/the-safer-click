@@ -118,12 +118,16 @@ export async function discoverResearch(queueItem, diagnostics = []) {
   return sources;
 }
 
-export async function collectFiles() {
+export async function collectFiles(queueItem = {}) {
   // Reserve the evidence contract and a complete working example before bulky
   // history/queue/implementation files. Never send truncated JSON or source.
   const articles = (await readdir(path.join(root, "content/articles"))).sort();
+  const targetSlug = queueItem.targetSlug ?? queueItem.publishedSlug;
+  const target = typeof targetSlug === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(targetSlug)
+    ? `content/articles/${targetSlug}.json` : null;
+  if (target && !existsSync(path.join(root,target))) throw new Error("Selected article update target is missing.");
   const paths = [
-    "EDITORIAL_POLICY.md", "engine/validate.mjs", `content/articles/${articles[0]}`,
+    "EDITORIAL_POLICY.md", "engine/validate.mjs", ...(target ? [target] : [`content/articles/${articles[0]}`]),
     "AUTONOMY.md", "site.config.json", "state/strategy.json", "prompts/operator.md",
     "README.md", "SECURITY.md",
     "state/operator.json", "state/strategy.json", "state/queue.json", "state/metrics.json",
@@ -138,7 +142,9 @@ export async function collectFiles() {
   for (const relative of paths) {
     if (!existsSync(path.join(root, relative))) continue;
     const content = await readFile(path.join(root, relative), "utf8");
-    if (relative in result || size + content.length > MAX_CONTEXT_CHARS) continue;
+    if (relative in result) continue;
+    if (relative === target && size + content.length > MAX_CONTEXT_CHARS) throw new Error("Selected article exceeds the bounded context; hold before API.");
+    if (size + content.length > MAX_CONTEXT_CHARS) continue;
     result[relative] = content;
     size += content.length;
   }
@@ -240,6 +246,7 @@ async function main() {
     console.log(`Remote operator held before API: ${readiness.reason}`);
     return;
   }
+  const files = await collectFiles(viable);
   if (!process.env.OPENAI_API_KEY) throw new Error("OPENAI_API_KEY is unavailable to the remote operator.");
 
   operator.api = budget.api;
@@ -251,7 +258,7 @@ async function main() {
     operator,
     queueItem: viable,
     articleInventory: (await loadArticles()).map(({slug,title,redirectTo}) => ({slug,title,redirectTo})),
-    files: await collectFiles(),
+    files,
     research
   };
   const { output, result } = await requestDecision(context);
