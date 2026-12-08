@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:15:37.663Z",
-  "measurementStatus": "live-no-traffic-source-connected",
+  "updatedAt": "2026-12-08T06:14:27.262Z",
+  "measurementStatus": "search-console-verification-awaiting-confirmation",
   "periods": [],
   "cumulative": {
     "publishedArticles": 24,
@@ -37,6 +37,7 @@
     "November24: reconciled remote publications: 20 distinct maintained guides and one preserved consolidation URL. Prior metric19 missed remote additions; duplicate guide excluded. Audience metrics remain null.",
     "November27: added a Google Calendar/iPhone unwanted-event guide;22 maintained guides plus1 consolidation alias. Confirmed hosted Gmail guide closed its queue item atomically. Website audience fields remain null.",
     "December1: added desktop Google Drive sharing review.24 maintained guides plus1 consolidation alias; audience measurements remain null. November API usage ledger estimate finalized at0.536842USD; this is an internal token-cost estimate, not a provider invoice.",
-    "December5: materially expanded existing sign-in-alert guide with Google session review;24 maintained guides remain. No traffic data or audience-growth inference."
+    "December5: materially expanded existing sign-in-alert guide with Google session review;24 maintained guides remain. No traffic data or audience-growth inference.",
+    "December8: inspected exact property in Search Console; access unavailable until ownership verification. Prepared local verification file, not deployed. No search or returning-reader values observed; remain null."
   ]
 }

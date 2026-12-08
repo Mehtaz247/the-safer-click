@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-08T06:14:27.262Z",
+  "service": "Google Search Console",
+  "property": "https://mehtaz247.github.io/the-safer-click/",
+  "access": "not-verified-for-current-browser-account",
+  "verificationMethod": "HTML file",
+  "preparation": "Downloaded exact file; retained only in ignored local draft directory. Not published or submitted.",
+  "status": "awaiting-action-time-confirmation",
+  "privacy": "No account email stored in public repository; no on-site analytics or personal-data collection added.",
+  "requestedAction": "Confirm granting the currently signed-in Google account verified ownership of this exact URL-prefix property. Then operator can publish verification file, verify ownership and submit sitemap.",
+  "metricsAvailable": false
+}

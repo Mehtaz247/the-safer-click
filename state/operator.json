@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCycleAt": "2026-12-05T07:15:37.849Z",
-  "lastSuccessfulCycleAt": "2026-12-05T07:15:38.678Z",
+  "lastCycleAt": "2026-12-08T06:15:36.422Z",
+  "lastSuccessfulCycleAt": "2026-12-08T06:15:37.492Z",
   "consecutiveFailures": 0,
   "publishedThisMonth": 1,
   "remote": {
@@ -9,8 +9,8 @@
     "execution": "github-hosted",
     "workflow": ".github/workflows/operator.yml",
     "schedule": "Daily at 04:23 UTC; editorial cadence remains strategy-controlled",
-    "lastVerifiedRunId": 35980872302,
-    "lastVerifiedAt": "2026-09-24T09:22:00.000Z",
+    "lastVerifiedRunId": 47857956850,
+    "lastVerifiedAt": "2026-12-08T06:15:36.123Z",
     "localHostRequired": false
   },
   "api": {

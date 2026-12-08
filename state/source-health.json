@@ -1,0 +1,758 @@
+{
+  "checkedAt": "2026-12-08T06:14:21.560Z",
+  "method": "Direct unauthenticated HEAD, six concurrent requests,7second timeout; checks availability only, not factual freshness.403/429 are retrieval restrictions, not proof of a broken reader link. Non-success HEAD responses received a GET follow-up, four concurrent,10second timeout; bodies cancelled after headers.",
+  "uniqueSources": 74,
+  "counts": {
+    "get-success-after-head-error": 36,
+    "retrieval-restricted-not-proven-broken": 5,
+    "responded-successfully": 30,
+    "network-or-timeout-not-proven-broken": 3
+  },
+  "results": [
+    {
+      "url": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+      "articles": [
+        "public-wifi-banking"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-protect-your-phone-hackers",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/articles/how-protect-your-phone-hackers",
+      "articles": [
+        "lost-phone-first-hour"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/articles/how-protect-your-phone-hackers"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+      "articles": [
+        "clicked-phishing-link"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+      "articles": [
+        "ten-minute-account-safety-reset"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams",
+      "articles": [
+        "fake-tech-support-warning"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it",
+      "articles": [
+        "clicked-phishing-link"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it"
+    },
+    {
+      "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "articles": [
+        "package-delivery-text-checks"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+      "articles": [
+        "qr-code-scam-checklist"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+      "articles": [
+        "bank-fraud-call-hang-up"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/12/scammers-are-delivering-phishing-messages-holiday-season",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/consumer-alerts/2024/12/scammers-are-delivering-phishing-messages-holiday-season",
+      "articles": [
+        "package-delivery-text-checks"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/consumer-alerts/2024/12/scammers-are-delivering-phishing-messages-holiday-season"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2025/01/got-text-about-unpaid-tolls-its-probably-scam",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/consumer-alerts/2025/01/got-text-about-unpaid-tolls-its-probably-scam",
+      "articles": [
+        "unpaid-toll-text-checks"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/consumer-alerts/2025/01/got-text-about-unpaid-tolls-its-probably-scam"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam",
+      "articles": [
+        "package-delivery-text-checks"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
+      "articles": [
+        "bank-fraud-call-hang-up"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/04/text-about-traffic-violation-probably-scam",
+      "status": 404,
+      "finalUrl": "https://consumer.ftc.gov/consumer-alerts/2026/04/text-about-traffic-violation-probably-scam",
+      "articles": [
+        "qr-code-scam-checklist"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://consumer.ftc.gov/consumer-alerts/2026/04/text-about-traffic-violation-probably-scam"
+    },
+    {
+      "url": "https://consumercomplaints.fcc.gov/hc/en-us/articles/115002234203-Unwanted-Calls-Texts-Phone",
+      "status": 403,
+      "finalUrl": "https://consumercomplaints.fcc.gov/hc/en-us/articles/115002234203-Unwanted-Calls-Texts-Phone",
+      "articles": [
+        "unpaid-toll-text-checks"
+      ],
+      "observation": "retrieval-restricted-not-proven-broken"
+    },
+    {
+      "url": "https://fidoalliance.org/the-state-of-passkeys-2026-global-consumer-and-workforce-report/",
+      "status": 200,
+      "finalUrl": "https://fidoalliance.org/the-state-of-passkeys-2026-global-consumer-and-workforce-report/",
+      "articles": [
+        "passkeys-plain-english"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/en-la/118575",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-la/118575",
+      "articles": [
+        "software-update-delay"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/en-us/101593",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/101593",
+      "articles": [
+        "lost-phone-first-hour"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/en-us/102444",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/102444",
+      "articles": [
+        "calendar-spam-review"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/en-us/102560",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/102560",
+      "articles": [
+        "new-sign-in-alert"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/en-us/102571",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/102571",
+      "articles": [
+        "connected-app-access"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/en-us/109345",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/109345",
+      "articles": [
+        "where-to-keep-recovery-codes"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/en-us/120837",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/120837",
+      "articles": [
+        "lost-phone-first-hour"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios",
+      "articles": [
+        "app-permission-review"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.apple.com/guide/iphone/control-access-to-information-in-apps-iph251e92810/ios",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/guide/iphone/control-access-to-information-in-apps-iph251e92810/ios",
+      "articles": [
+        "app-permission-review"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/1187538?co=GENIE.Platform%3DDesktop&hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/1187538",
+      "articles": [
+        "where-to-keep-recovery-codes"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/1187538"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/1187538?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/1187538",
+      "articles": [
+        "google-recovery-contact-or-backup-code"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/1187538"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/13533235?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/13533235",
+      "articles": [
+        "connected-app-access"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/13533235"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/183723?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/183723",
+      "articles": [
+        "changing-recovery-phone-number",
+        "google-recovery-contact-or-backup-code"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/183723"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/3067630?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/3067630",
+      "articles": [
+        "new-sign-in-alert"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/3067630"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/6294825?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/6294825",
+      "articles": [
+        "new-sign-in-alert"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/6294825"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/7026266?hl=En",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/7026266",
+      "articles": [
+        "new-sign-in-alert"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/7026266"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/7305876?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/accounts/answer/7305876",
+      "articles": [
+        "new-sign-in-alert"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/accounts/answer/7305876"
+    },
+    {
+      "url": "https://support.google.com/android/answer/13530434?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/android/answer/13530434",
+      "articles": [
+        "app-permission-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/android/answer/13530434"
+    },
+    {
+      "url": "https://support.google.com/android/answer/6160491?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/android/answer/6160491",
+      "articles": [
+        "lost-phone-first-hour"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/android/answer/6160491"
+    },
+    {
+      "url": "https://support.google.com/android/answer/7680439?hl=en-en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/android/answer/7680439",
+      "articles": [
+        "software-update-delay"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/android/answer/7680439"
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/13155911?co=GENIE.Platform%3DDesktop&hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/calendar/answer/13155911",
+      "articles": [
+        "calendar-spam-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/calendar/answer/13155911"
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/13159188?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/calendar/answer/13159188",
+      "articles": [
+        "calendar-spam-review",
+        "shared-calendar-privacy"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/calendar/answer/13159188"
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/37082?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/calendar/answer/37082",
+      "articles": [
+        "shared-calendar-privacy"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/calendar/answer/37082"
+    },
+    {
+      "url": "https://support.google.com/chrome_webstore/answer/2664769?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/chrome_webstore/answer/2664769",
+      "articles": [
+        "browser-extension-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/chrome_webstore/answer/2664769"
+    },
+    {
+      "url": "https://support.google.com/chrome/answer/14124480?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/chrome/answer/14124480",
+      "articles": [
+        "passkeys-plain-english"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/chrome/answer/14124480"
+    },
+    {
+      "url": "https://support.google.com/chrome/answer/3220216?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/chrome/answer/3220216",
+      "articles": [
+        "browser-notification-spam"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/chrome/answer/3220216"
+    },
+    {
+      "url": "https://support.google.com/drive/answer/16722399?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/drive/answer/16722399",
+      "articles": [
+        "google-drive-sharing-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/drive/answer/16722399"
+    },
+    {
+      "url": "https://support.google.com/drive/answer/7166529?co=GENIE.Platform%3DDesktop&hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/drive/answer/7166529",
+      "articles": [
+        "google-drive-sharing-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/drive/answer/7166529"
+    },
+    {
+      "url": "https://support.google.com/googleplay/answer/9431959?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/googleplay/answer/9431959",
+      "articles": [
+        "app-permission-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/googleplay/answer/9431959"
+    },
+    {
+      "url": "https://support.google.com/mail/answer/10957?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/mail/answer/10957",
+      "articles": [
+        "gmail-forwarding-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/mail/answer/10957"
+    },
+    {
+      "url": "https://support.google.com/mail/answer/7015314?hl=en",
+      "status": 404,
+      "finalUrl": "https://support.google.com/mail/answer/7015314",
+      "articles": [
+        "gmail-forwarding-review"
+      ],
+      "observation": "get-success-after-head-error",
+      "getStatus": 200,
+      "getFinalUrl": "https://support.google.com/mail/answer/7015314"
+    },
+    {
+      "url": "https://support.microsoft.com/en-gb/accounts-billing/manage/security-info-scheduled-for-removal",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-gb/accounts-billing/manage/security-info-scheduled-for-removal",
+      "articles": [
+        "changing-recovery-phone-number"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.microsoft.com/en-US/accounts-billing/manage/how-to-get-a-microsoft-account-recovery-code",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-get-a-microsoft-account-recovery-code",
+      "articles": [
+        "where-to-keep-recovery-codes"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/accounts-billing/security/what-happens-if-there-s-an-unusual-sign-in-to-your-account",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-us/accounts-billing/security/what-happens-if-there-s-an-unusual-sign-in-to-your-account",
+      "articles": [
+        "new-sign-in-alert"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/authenticator/microsoft-authenticator-faqs",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-us/authenticator/microsoft-authenticator-faqs",
+      "articles": [
+        "new-sign-in-alert"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/edge/add-turn-off-or-remove-extensions-in-microsoft-edge",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-us/edge/add-turn-off-or-remove-extensions-in-microsoft-edge",
+      "articles": [
+        "browser-extension-review"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/edge/manage-website-notifications-in-microsoft-edge",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-us/edge/manage-website-notifications-in-microsoft-edge",
+      "articles": [
+        "browser-notification-spam"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/office/protect-yourself-from-tech-support-scams",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-us/support/protect-yourself-from-online-scams-and-attacks",
+      "articles": [
+        "fake-tech-support-warning"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://support.microsoft.com/en-US/Windows/Deployment/Updates-Lifecycle/windows-update-faq",
+      "status": 200,
+      "finalUrl": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq",
+      "articles": [
+        "software-update-delay"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.cisa.gov/ncas/tips/st05-012",
+      "status": 200,
+      "finalUrl": "https://www.cisa.gov/MFA",
+      "articles": [
+        "passkeys-plain-english"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.cisa.gov/news-events/news/holiday-traveling-personal-internet-enabled-devices",
+      "status": 200,
+      "finalUrl": "https://www.cisa.gov/news-events/news/holiday-traveling-personal-internet-enabled-devices",
+      "articles": [
+        "public-wifi-banking"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.cisa.gov/resources-tools/training/cyb3rsmrt-use-password-manager-create-and-remember-strong-passwords",
+      "status": 200,
+      "finalUrl": "https://www.cisa.gov/resources-tools/training/cyb3rsmrt-use-password-manager-create-and-remember-strong-passwords",
+      "articles": [
+        "choosing-a-password-manager"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world",
+      "status": 200,
+      "finalUrl": "https://www.cisa.gov/cybersecurity-awareness-month",
+      "articles": [
+        "ten-minute-account-safety-reset"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-common-types-of-fraud-and-scams-en-2092/",
+      "status": 403,
+      "finalUrl": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-common-types-of-fraud-and-scams-en-2092/",
+      "articles": [
+        "qr-code-scam-checklist"
+      ],
+      "observation": "retrieval-restricted-not-proven-broken"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/who-do-i-contact-for-help-with-a-scam-or-fraud-en-1777/",
+      "status": 403,
+      "finalUrl": "https://www.consumerfinance.gov/ask-cfpb/who-do-i-contact-for-help-with-a-scam-or-fraud-en-1777/",
+      "articles": [
+        "bank-fraud-call-hang-up"
+      ],
+      "observation": "retrieval-restricted-not-proven-broken"
+    },
+    {
+      "url": "https://www.cyber.gov.au/publication/personal-cyber-security-handbook/secure-your-online-activity",
+      "status": null,
+      "articles": [
+        "public-wifi-banking"
+      ],
+      "observation": "network-or-timeout-not-proven-broken"
+    },
+    {
+      "url": "https://www.cyber.gov.au/threats/types-threats/phishing",
+      "status": null,
+      "articles": [
+        "clicked-phishing-link"
+      ],
+      "observation": "network-or-timeout-not-proven-broken"
+    },
+    {
+      "url": "https://www.fbi.gov/investigate/cyber/alerts/2025/unsolicited-packages-containing-qr-codes-used-to-initiate-fraud-schemes",
+      "status": 403,
+      "finalUrl": "https://www.fbi.gov/investigate/cyber/alerts/2025/unsolicited-packages-containing-qr-codes-used-to-initiate-fraud-schemes",
+      "articles": [
+        "qr-code-scam-checklist"
+      ],
+      "observation": "retrieval-restricted-not-proven-broken"
+    },
+    {
+      "url": "https://www.ic3.gov/PSA/2024/PSA240412/",
+      "status": 200,
+      "finalUrl": "https://www.ic3.gov/PSA/2024/PSA240412/",
+      "articles": [
+        "unpaid-toll-text-checks"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.identitytheft.gov/",
+      "status": 200,
+      "finalUrl": "https://www.identitytheft.gov/",
+      "articles": [
+        "unpaid-toll-text-checks"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/keeping-devices-and-software-up-to-date",
+      "status": 200,
+      "finalUrl": "https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/keeping-devices-and-software-up-to-date",
+      "articles": [
+        "software-update-delay"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/passwords/password-manager-buyers-guide",
+      "status": 200,
+      "finalUrl": "https://www.ncsc.gov.uk/collection/passwords/password-manager-buyers-guide",
+      "articles": [
+        "choosing-a-password-manager"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/password-managers",
+      "status": 200,
+      "finalUrl": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online",
+      "articles": [
+        "choosing-a-password-manager"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/vulnerability-management/guidance/policy-update-by-default",
+      "status": 200,
+      "finalUrl": "https://www.ncsc.gov.uk/collection/vulnerability-management/guidance/policy-update-by-default",
+      "articles": [
+        "software-update-delay"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/section/respond-recover/phishing",
+      "status": 200,
+      "finalUrl": "https://www.ncsc.gov.uk/section/respond-recover/phishing",
+      "articles": [
+        "clicked-phishing-link"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
+      "status": 200,
+      "finalUrl": "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
+      "articles": [
+        "choosing-a-password-manager",
+        "passkeys-plain-english",
+        "ten-minute-account-safety-reset"
+      ],
+      "observation": "responded-successfully"
+    },
+    {
+      "url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2711968/nsa-issues-guidance-on-securing-wireless-devices-in-public-settings/",
+      "status": 403,
+      "finalUrl": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2711968/nsa-issues-guidance-on-securing-wireless-devices-in-public-settings/",
+      "articles": [
+        "public-wifi-banking"
+      ],
+      "observation": "retrieval-restricted-not-proven-broken"
+    },
+    {
+      "url": "https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams",
+      "status": null,
+      "articles": [
+        "package-delivery-text-checks"
+      ],
+      "observation": "network-or-timeout-not-proven-broken"
+    }
+  ],
+  "conclusion": "66 of74 unique cited URLs returned successful HTTP responses (36 needed GET after HEAD404). Five were restricted and three timed out or failed transport; none established a broken reader link. Availability is not factual verification.",
+  "retrievalCrossCheck": {
+    "googleDevices": "Full official text readable through web retrieval",
+    "ftcPhishing": "Full official text readable through web retrieval",
+    "apiKeysUsed": false
+  }
+}

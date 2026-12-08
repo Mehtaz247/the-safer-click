@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:15:37.663Z",
+  "updatedAt": "2026-12-08T06:14:27.262Z",
   "items": [
     {
       "id": "qr-code-scam-check",
@@ -287,8 +287,8 @@
       "workingTitle": "Connect a verified website measurement source",
       "readerQuestion": "Can search and returning-reader outcomes be observed?",
       "priority": 85,
-      "status": "idea",
-      "reason": "Next outer operator cycle: inspect Search Console for this exact GitHub Pages URL prefix, check whether access is already available, and perform reversible site verification if possible. No account creation, payment, paid search or on-site personal-data collection. Record observed access state; request only a truly necessary login or verification action. This is an operational browser task and must not be sent to paid article drafting."
+      "status": "blocked",
+      "reason": "December8 actual browser inspection: Google session available, exact URL-prefix property shows no access and HTML-file verification options. Exact file downloaded and retained in ignored state/drafts/search-console. No file published and no final verification performed. Await action-time confirmation required by browser safety policy for granting verified property ownership; do not repeat paid article calls for this task."
     },
     {
       "id": "change-recovery-phone",
@@ -387,6 +387,17 @@
       "targetSlug": "new-sign-in-alert",
       "publishedSlug": "new-sign-in-alert",
       "completedAt": "2026-12-05"
+    },
+    {
+      "id": "source-availability-audit-2026-12-08",
+      "kind": "operational",
+      "pillar": "safer-defaults",
+      "workingTitle": "Audit all cited source URLs",
+      "readerQuestion": "Are source links still retrievable?",
+      "priority": 80,
+      "status": "completed",
+      "completedAt": "2026-12-08",
+      "reason": "66 of74 unique cited URLs returned successful HTTP responses (36 needed GET after HEAD404). Five were restricted and three timed out or failed transport; none established a broken reader link. Availability is not factual verification. Do not mass-replace links based on HEAD errors."
     }
   ]
 }
