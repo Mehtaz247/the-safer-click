@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:14:27.262Z",
+  "updatedAt": "2026-12-11T03:38:08.816Z",
   "items": [
     {
       "id": "qr-code-scam-check",
@@ -398,6 +398,31 @@
       "status": "completed",
       "completedAt": "2026-12-08",
       "reason": "66 of74 unique cited URLs returned successful HTTP responses (36 needed GET after HEAD404). Five were restricted and three timed out or failed transport; none established a broken reader link. Availability is not factual verification. Do not mass-replace links based on HEAD errors."
+    },
+    {
+      "id": "gift-card-payment-scam",
+      "pillar": "scam-defense",
+      "workingTitle": "Someone Told You to Buy Gift Cards and Send the Numbers",
+      "readerQuestion": "What should I do about an unexpected request for gift-card numbers?",
+      "priority": 78,
+      "status": "published",
+      "publishedSlug": "gift-card-payment-scam",
+      "publishedAt": "2026-12-11",
+      "reason": "Published stage-based prevention and issuer-reporting guide from two current FTC pages, with U.S. reporting limits and no guaranteed refund."
+    },
+    {
+      "id": "gift-card-physical-inspection",
+      "pillar": "scam-defense",
+      "workingTitle": "Inspect gift cards for tampering before buying",
+      "readerQuestion": "What should I check on a gift card before purchase?",
+      "targetSlug": "gift-card-payment-scam",
+      "priority": 71,
+      "status": "idea",
+      "sourceSeeds": [
+        "https://consumer.ftc.gov/consumer-alerts/2024/12/check-out-gift-cards-you-buy-them",
+        "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams"
+      ],
+      "reason": "Research a concise additional section in the existing gift-card guide on physical tampering. Require fresh primary evidence; use update_article and complete target, not an overlapping new page. Preserve unexpected-payment versus genuine-gift scope."
     }
   ]
 }
