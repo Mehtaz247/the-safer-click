@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T03:38:08.816Z",
+  "updatedAt": "2026-12-15T06:08:31.466Z",
   "items": [
     {
       "id": "qr-code-scam-check",
@@ -417,12 +417,14 @@
       "readerQuestion": "What should I check on a gift card before purchase?",
       "targetSlug": "gift-card-payment-scam",
       "priority": 71,
-      "status": "idea",
+      "status": "published",
       "sourceSeeds": [
         "https://consumer.ftc.gov/consumer-alerts/2024/12/check-out-gift-cards-you-buy-them",
         "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams"
       ],
-      "reason": "Research a concise additional section in the existing gift-card guide on physical tampering. Require fresh primary evidence; use update_article and complete target, not an overlapping new page. Preserve unexpected-payment versus genuine-gift scope."
+      "reason": "Merged into existing guide after current public-web retrieval of both FTC sources. Hosted403 holds were correct and incurred0APIcost; no access safeguard bypassed.",
+      "publishedSlug": "gift-card-payment-scam",
+      "completedAt": "2026-12-15"
     }
   ]
 }
