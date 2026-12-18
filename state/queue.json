@@ -425,6 +425,19 @@
       "reason": "Merged into existing guide after current public-web retrieval of both FTC sources. Hosted403 holds were correct and incurred0APIcost; no access safeguard bypassed.",
       "publishedSlug": "gift-card-payment-scam",
       "completedAt": "2026-12-15"
+    },
+    {
+      "id": "bank-call-recovery-review",
+      "kind": "editorial",
+      "pillar": "scam-defense",
+      "workingTitle": "What to do after acting on a fake bank call",
+      "readerQuestion": "Who should I contact after sharing a code, sending money or allowing device access?",
+      "priority": 90,
+      "status": "published",
+      "targetSlug": "bank-fraud-call-hang-up",
+      "publishedSlug": "bank-fraud-call-hang-up",
+      "completedAt": "2026-12-18",
+      "reason": "Early review of a featured guide due December 29. Expanded recovery by exposure and payment provider after checking four agency sources."
     }
   ]
 }

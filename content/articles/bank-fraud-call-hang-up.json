@@ -5,22 +5,27 @@
   "dek": "A real-looking caller ID and private account details still do not prove who is on the line. Use a channel the caller cannot control.",
   "description": "What to do when someone claiming to be your bank calls about fraud: hang up, verify through a trusted channel, and never move money to protect it.",
   "pillar": "scam-defense",
-  "tags": ["bank scams", "impersonation", "phone safety"],
+  "tags": [
+    "bank scams",
+    "impersonation",
+    "phone safety"
+  ],
   "published": "2026-08-31",
-  "updated": "2026-08-31",
-  "reviewDue": "2026-12-29",
+  "updated": "2026-12-18",
+  "reviewDue": "2027-04-17",
   "readingMinutes": 6,
   "featured": true,
   "takeaway": [
     "Write down the claim, then end the call.",
     "Contact the bank through its official app, a recent statement, or the number on the back of your card.",
-    "Never move money, share a verification code, or allow remote access because an unexpected caller tells you to."
+    "Never move money, share a verification code, or allow remote access because an unexpected caller tells you to.",
+    "If you already shared access or sent money, contact the bank or payment provider immediately through its official channel."
   ],
   "sections": [
     {
       "heading": "The safe response is the same whether the call is real or fake",
       "paragraphs": [
-        "An unexpected fraud call is designed to make you act before you verify. The caller may know your name, address, bank, or part of an account number. Those details can make the story feel credible, but they are not proof of identity.",
+        "A scammer posing as a bank may pressure you to act before you verify. The caller may know your name, address, bank, or part of an account number. Those details can make the story feel credible, but they are not proof of identity.",
         "You do not need to decide whether the voice is convincing. You only need to move the conversation to a channel you chose yourself. Ask what institution is calling and what the alleged problem is. Do not confirm account details. Then end the call."
       ]
     },
@@ -47,10 +52,13 @@
       "callout": "A verification code is for proving your identity to the service that sent it. It is not a code to read aloud to an unexpected caller."
     },
     {
-      "heading": "If you already acted",
+      "heading": "If you already gave something to the caller",
       "paragraphs": [
-        "Contact the financial institution through a trusted channel now. Explain exactly what information you disclosed, whether you installed software, and whether money moved. Change affected credentials from a device you trust and follow the institution's recovery instructions.",
-        "In the United States, the Federal Trade Commission accepts reports at ReportFraud.ftc.gov, and the Consumer Financial Protection Bureau points victims to the FTC, the FBI's Internet Crime Complaint Center, state attorneys general, and local law enforcement. Outside the United States, use your national fraud-reporting service and local financial regulator. Reporting is separate from contacting the bank; do both when money or account access is at risk."
+        "Contact your bank through a trusted channel right away. Tell the fraud team what you shared, whether the caller controlled your device, and whether money moved. If more than one of those happened, report them all.",
+        "If you shared a banking password or verification code, tell the bank which account it was for. Follow the bank's instructions to secure the account. The FTC recommends replacing a compromised password and changing it on any other account where you reused it.",
+        "If you sent money, identify which service moved it. The U.S. FTC advises reporting a bank transfer to your bank, an app payment to the app provider, and a transfer through a wire transfer service to that service. Ask promptly if the payment can be reversed. Recovery depends on the circumstances and is uncertain.",
+        "If the caller controlled your device, use another device you trust to contact the bank. The FTC recommends updating your security software and running a scan on the affected device. Change compromised passwords from a trusted device.",
+        "In the United States, the FTC accepts reports at ReportFraud.ftc.gov. The Consumer Financial Protection Bureau also lists the FBI's Internet Crime Complaint Center, state attorneys general, and local law enforcement. Outside the United States, use your local fraud reporting route. Contact the bank or payment provider promptly even if you have already filed a report."
       ]
     }
   ],
@@ -59,24 +67,34 @@
       "title": "How to handle unexpected calls that claim your money is at risk",
       "publisher": "U.S. Federal Trade Commission",
       "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
-      "accessed": "2026-08-31",
+      "accessed": "2026-12-18",
       "primary": true
     },
     {
       "title": "Got a call about fraud activity on your bank account? It could be a scammer",
       "publisher": "U.S. Federal Trade Commission",
       "url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
-      "accessed": "2026-08-31",
+      "accessed": "2026-12-18",
       "primary": true
     },
     {
       "title": "Who do I contact for help with a scam or fraud?",
       "publisher": "Consumer Financial Protection Bureau",
       "url": "https://www.consumerfinance.gov/ask-cfpb/who-do-i-contact-for-help-with-a-scam-or-fraud-en-1777/",
-      "accessed": "2026-08-31",
+      "accessed": "2026-12-18",
+      "primary": true
+    },
+    {
+      "title": "What To Do if You Were Scammed",
+      "publisher": "U.S. Federal Trade Commission",
+      "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "accessed": "2026-12-18",
       "primary": true
     }
   ],
-  "quality": {"score": 94, "reviewedBy": "bootstrap editorial review", "notes": "Primary-source action guide; country-specific reporting is labeled."}
+  "quality": {
+    "score": 94,
+    "reviewedBy": "bootstrap editorial review",
+    "notes": "Primary-source action guide; country-specific reporting is labeled. December 18 evidence review refreshed all existing sources and added response steps by exposure and payment provider. No refund rights or outcomes asserted."
+  }
 }
-
