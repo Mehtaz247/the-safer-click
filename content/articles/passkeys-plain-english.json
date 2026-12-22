@@ -2,13 +2,18 @@
   "schemaVersion": 1,
   "slug": "passkeys-plain-english",
   "title": "Passkeys, in Plain English: What Changes When You Turn One On",
-  "dek": "A passkey replaces a password with a sign-in tied to a device or password manager. It is usually safer against phishing—but recovery still deserves attention.",
+  "dek": "A passkey lets you unlock a device to sign in. It resists fake sign-in pages, and it helps to know how you will get back in if you lose the device.",
   "description": "A practical explanation of passkeys, why they resist phishing, where they are stored, and what to check before enabling one.",
   "pillar": "safer-defaults",
-  "tags": ["passkeys", "passwords", "phishing", "account security"],
+  "tags": [
+    "passkeys",
+    "passwords",
+    "phishing",
+    "account security"
+  ],
   "published": "2026-08-31",
-  "updated": "2026-08-31",
-  "reviewDue": "2026-12-29",
+  "updated": "2026-12-22",
+  "reviewDue": "2027-04-21",
   "readingMinutes": 7,
   "featured": true,
   "takeaway": [
@@ -27,7 +32,7 @@
     {
       "heading": "Why passkeys resist common phishing",
       "paragraphs": [
-        "Passkeys are bound to the site or app for which they were created. A lookalike site cannot simply collect a passkey and replay it elsewhere. CISA identifies FIDO/WebAuthn as the widely available phishing-resistant authentication approach and recommends moving toward it where possible.",
+        "A passkey is tied to the service where you created it. NIST describes WebAuthn as phishing resistant because the sign-in credential is bound to the service’s domain. A lookalike site cannot collect and reuse it like a password.",
         "That does not make every account invulnerable. A person who can unlock a device with a saved passkey may be able to sign in, and account-recovery channels can still be attacked. Passkeys reduce a major class of risk; they do not remove the need for device security or careful recovery settings."
       ]
     },
@@ -53,6 +58,14 @@
       ]
     },
     {
+      "heading": "If you lose a device with a Google Account passkey",
+      "paragraphs": [
+        "For a personal Google Account, use another trusted device to sign in. If the passkey prompt is in the way, Google offers Try another way to see your other available methods. Adding a Google passkey leaves the account’s existing sign-in and recovery options in place. Check those options before you need them.",
+        "Once signed in, check Security & sign-in. For a passkey you created on the missing device, open Passkeys and security keys and remove the matching entry. For a passkey Android created automatically, Google directs you to Manage all devices under Your devices and asks you to sign out of the missing device. If the same device name appears on several sessions and you cannot distinguish them, Google recommends signing out of all sessions with that name.",
+        "If Google still offers a removed passkey, check your credential manager for a saved copy. Confirm you have another working sign-in method before deleting a saved credential. These steps describe Google Account access. For a passkey used with a different service, check that service’s own account settings. Work and school Google Accounts may follow administrator policies."
+      ]
+    },
+    {
       "heading": "When to wait",
       "paragraphs": [
         "Wait if the only available device is shared, if you do not understand how a synced passkey would move to a replacement phone, or if losing the device would leave you without a verified recovery route. Fix those conditions first.",
@@ -62,34 +75,37 @@
   ],
   "sources": [
     {
-      "title": "More than a Password",
-      "publisher": "Cybersecurity and Infrastructure Security Agency",
-      "url": "https://www.cisa.gov/ncas/tips/st05-012",
-      "accessed": "2026-08-31",
-      "primary": true
-    },
-    {
       "title": "How Do I Create a Good Password?",
       "publisher": "National Institute of Standards and Technology",
       "url": "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
-      "accessed": "2026-08-31",
+      "accessed": "2026-12-22",
       "primary": true
     },
     {
       "title": "Sign-in to your applications & websites with passkeys",
       "publisher": "Google Chrome Help",
       "url": "https://support.google.com/chrome/answer/14124480?hl=en",
-      "accessed": "2026-08-31",
+      "accessed": "2026-12-22",
       "primary": true
     },
     {
-      "title": "The State of Passkeys 2026: Global Consumer and Workforce Report",
-      "publisher": "FIDO Alliance",
-      "url": "https://fidoalliance.org/the-state-of-passkeys-2026-global-consumer-and-workforce-report/",
-      "accessed": "2026-08-31",
+      "title": "Authentication and Authenticator Management",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "accessed": "2026-12-22",
+      "primary": true
+    },
+    {
+      "title": "Sign in with a passkey instead of a password",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/13548313?hl=en",
+      "accessed": "2026-12-22",
       "primary": true
     }
   ],
-  "quality": {"score": 92, "reviewedBy": "bootstrap editorial review", "notes": "Explains benefits and recovery tradeoffs without universal platform claims."}
+  "quality": {
+    "score": 92,
+    "reviewedBy": "bootstrap editorial review",
+    "notes": "Explains benefits and recovery tradeoffs without universal platform claims. December 22 review added personal Google Account lost-device steps and replaced an inaccessible CISA citation with the relevant NIST standard. Removed unused survey citation."
+  }
 }
-

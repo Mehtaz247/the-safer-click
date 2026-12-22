@@ -384,3 +384,6 @@
 {"at":"2026-12-19T10:10:19.736Z","type":"remote-operator","status":"held-before-api","queueItem":null,"reason":"no-queue-item","researchSources":[],"reservedCostUsd":0}
 {"at":"2026-12-20T10:15:04.661Z","type":"remote-operator","status":"held-before-api","queueItem":null,"reason":"no-queue-item","researchSources":[],"reservedCostUsd":0}
 {"at":"2026-12-21T12:00:23.807Z","type":"remote-operator","status":"held-before-api","queueItem":null,"reason":"no-queue-item","researchSources":[],"reservedCostUsd":0}
+{"at":"2026-12-22T05:00:08.411Z","type":"editorial-cycle","status":"awaiting-deployment-verification","article":"passkeys-plain-english","operation":"update_article","primarySourcesChecked":4,"openCorrections":0,"overdueReviews":0,"activeExperiments":0,"apiCostUsd":0,"decision":"No viable queued editorial item. Reviewed featured guide before December 29 due date.","lesson":"CISA citation inaccessible on public web retrieval. Replaced with retrievable NIST WebAuthn guidance without classifying original link as broken.","next":"Review account safety reset before December 29."}
+{"at":"2026-12-22T05:00:08.721Z","type":"cycle","status":"started"}
+{"at":"2026-12-22T05:00:09.762Z","type":"cycle","status":"verified","summary":"Content, tests, build, and rendered output passed."}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:03:54.940Z",
+  "updatedAt": "2026-12-22T05:00:08.411Z",
   "measurementStatus": "search-console-verification-awaiting-confirmation",
   "periods": [],
   "cumulative": {
@@ -41,6 +41,7 @@
     "December8: inspected exact property in Search Console; access unavailable until ownership verification. Prepared local verification file, not deployed. No search or returning-reader values observed; remain null.",
     "December11: published gift-card payment-demand guide from two FTC sources;25 maintained guides. Search Console confirmation is still pending; no search, traffic or returning-reader values observed.",
     "December15: expanded existing gift-card guide with tampering inspection.25 maintained guides remain; no audience metrics observed. Search Console confirmation still pending.",
-    "December 18: refreshed the featured bank impersonation guide and added recovery steps by payment provider and exposure. 25 maintained guides. Audience measurements remain unavailable."
+    "December 18: refreshed the featured bank impersonation guide and added recovery steps by payment provider and exposure. 25 maintained guides. Audience measurements remain unavailable.",
+    "December 22: reviewed and expanded passkeys guide with personal Google Account lost-device response. 25 maintained guides. Audience metrics remain unavailable."
   ]
 }

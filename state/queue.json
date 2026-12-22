@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:08:31.466Z",
+  "updatedAt": "2026-12-22T05:00:08.411Z",
   "items": [
     {
       "id": "qr-code-scam-check",
@@ -438,6 +438,19 @@
       "publishedSlug": "bank-fraud-call-hang-up",
       "completedAt": "2026-12-18",
       "reason": "Early review of a featured guide due December 29. Expanded recovery by exposure and payment provider after checking four agency sources."
+    },
+    {
+      "id": "google-passkey-lost-device-review",
+      "kind": "editorial",
+      "pillar": "safer-defaults",
+      "workingTitle": "What to do when a device with a Google passkey goes missing",
+      "readerQuestion": "How do I remove a passkey after losing a device?",
+      "priority": 90,
+      "status": "published",
+      "targetSlug": "passkeys-plain-english",
+      "publishedSlug": "passkeys-plain-english",
+      "completedAt": "2026-12-22",
+      "reason": "Early review of featured guide due December 29. Added separate actions for user-created and Android-registered passkeys."
     }
   ]
 }
