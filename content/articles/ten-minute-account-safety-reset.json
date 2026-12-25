@@ -5,10 +5,15 @@
   "dek": "If you only have time to secure one account today, start with the email account that resets the others.",
   "description": "A prioritized ten-minute account security checklist covering email, passkeys or MFA, recovery details, sessions, and software updates.",
   "pillar": "account-safety",
-  "tags": ["email security", "MFA", "password manager", "account recovery"],
+  "tags": [
+    "email security",
+    "MFA",
+    "password manager",
+    "account recovery"
+  ],
   "published": "2026-08-31",
-  "updated": "2026-08-31",
-  "reviewDue": "2026-12-29",
+  "updated": "2026-12-25",
+  "reviewDue": "2027-04-24",
   "readingMinutes": 6,
   "featured": false,
   "takeaway": [
@@ -21,7 +26,7 @@
       "heading": "Why email comes first",
       "paragraphs": [
         "Your main email account is often the recovery route for shopping, social, work, and financial services. Someone who controls that inbox may be able to request reset links for other accounts, read security alerts, and hide evidence by deleting or forwarding messages.",
-        "That makes email a useful first target for a short security reset. This checklist is for preventive maintenance. If you already see an unknown login, a password change you did not make, or messages you did not send, use the provider's account-recovery process immediately instead."
+        "This makes email a useful starting point for preventive maintenance. Treat ten minutes as a way to begin, not a deadline for finishing security changes. If you see an unknown sign-in, an unexpected password change or messages you did not send, follow the provider’s compromised-account instructions promptly. Google separates reviewing suspicious events while signed in from account recovery when you cannot sign in."
       ]
     },
     {
@@ -34,8 +39,9 @@
     {
       "heading": "Minutes 3–6: check recovery and sessions",
       "paragraphs": [
-        "Review the recovery phone numbers and email addresses. Remove anything you do not recognize or can no longer access. If the provider offers backup or recovery codes, generate a current set and store it somewhere you can reach if the phone is lost—not only on that phone.",
-        "Open the list of signed-in devices or recent security activity. Sign out sessions you do not recognize. If the service offers a single 'sign out everywhere' control and you suspect compromise, use it after changing the sign-in method."
+        "Review recovery phone numbers and email addresses. For planned maintenance, add and verify a replacement you control before retiring an old method. Check the provider’s waiting periods and keep another working sign-in route. If a recovery detail is unfamiliar, use the provider’s compromised-account instructions promptly. Store backup codes somewhere you can reach when your phone is lost.",
+        "Open the list of signed-in devices or recent security activity. Sign out sessions you do not recognize. If the service offers a single 'sign out everywhere' control and you suspect compromise, use it after changing the sign-in method.",
+        "For personal Google Accounts, recovery choices vary by region, account and device. Google says you cannot add recovery information while locked out or in the recovery process, and codes may still go to previous recovery information for seven days after a change. Our recommendation is to prepare recovery access while you can still sign in. Work and school accounts may need an administrator."
       ]
     },
     {
@@ -58,31 +64,48 @@
         "Review devices, sessions, forwarding rules, and connected apps.",
         "Install updates and put the next important account on your calendar."
       ]
+    },
+    {
+      "heading": "If the review reveals unfamiliar activity",
+      "paragraphs": [
+        "Stop treating the task as routine maintenance and follow the provider’s security guidance. In a Google Account, review Recent security events under Security & sign-in and mark activity that was not yours. Review devices as well. If you cannot sign in, use Google’s account recovery route.",
+        "The FTC recommends reviewing recovery information and email forwarding after regaining control of an account. Our recommendation is to keep a private note of the changes you found and the actions you took. Avoid putting backup codes or passwords in that note. Recovery can take longer than this checklist’s suggested time."
+      ]
     }
   ],
   "sources": [
     {
-      "title": "Secure Our World",
-      "publisher": "Cybersecurity and Infrastructure Security Agency",
-      "url": "https://www.cisa.gov/secure-our-world",
-      "accessed": "2026-08-31",
-      "primary": true
-    },
-    {
       "title": "How Do I Create a Good Password?",
       "publisher": "National Institute of Standards and Technology",
       "url": "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
-      "accessed": "2026-08-31",
+      "accessed": "2026-12-25",
       "primary": true
     },
     {
       "title": "How To Recover Your Hacked Email or Social Media Account",
       "publisher": "U.S. Federal Trade Commission",
       "url": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
-      "accessed": "2026-08-31",
+      "accessed": "2026-12-25",
+      "primary": true
+    },
+    {
+      "title": "Set up recovery options",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/183723?hl=en",
+      "accessed": "2026-12-25",
+      "primary": true
+    },
+    {
+      "title": "Secure a hacked or compromised Google Account",
+      "publisher": "Google Account Help",
+      "url": "https://support.google.com/accounts/answer/6294825?hl=en",
+      "accessed": "2026-12-25",
       "primary": true
     }
   ],
-  "quality": {"score": 91, "reviewedBy": "bootstrap editorial review", "notes": "Prioritized checklist; separates prevention from active compromise recovery."}
+  "quality": {
+    "score": 91,
+    "reviewedBy": "bootstrap editorial review",
+    "notes": "Prioritized checklist; separates prevention from active compromise recovery. December 25 correction distinguishes planned replacement of recovery details from unfamiliar recovery information and active compromise. Google timing and managed-account limits labeled. CISA unavailable in this retrieval, replaced by relevant provider sources."
+  }
 }
-

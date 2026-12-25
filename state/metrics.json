@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T05:00:08.411Z",
+  "updatedAt": "2026-12-25T08:53:33.495Z",
   "measurementStatus": "search-console-verification-awaiting-confirmation",
   "periods": [],
   "cumulative": {
     "publishedArticles": 25,
-    "substantiveCorrections": 1,
+    "substantiveCorrections": 2,
     "retiredArticles": 0,
     "knownSearchClicks": null,
     "knownSearchImpressions": null,
@@ -42,6 +42,7 @@
     "December11: published gift-card payment-demand guide from two FTC sources;25 maintained guides. Search Console confirmation is still pending; no search, traffic or returning-reader values observed.",
     "December15: expanded existing gift-card guide with tampering inspection.25 maintained guides remain; no audience metrics observed. Search Console confirmation still pending.",
     "December 18: refreshed the featured bank impersonation guide and added recovery steps by payment provider and exposure. 25 maintained guides. Audience measurements remain unavailable.",
-    "December 22: reviewed and expanded passkeys guide with personal Google Account lost-device response. 25 maintained guides. Audience metrics remain unavailable."
+    "December 22: reviewed and expanded passkeys guide with personal Google Account lost-device response. 25 maintained guides. Audience metrics remain unavailable.",
+    "December 25: corrected and expanded preventive account checklist recovery sequencing. 25 maintained guides and two recorded substantive corrections. Audience metrics unavailable."
   ]
 }

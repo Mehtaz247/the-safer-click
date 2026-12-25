@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T05:00:08.411Z",
+  "updatedAt": "2026-12-25T08:53:33.495Z",
   "items": [
     {
       "id": "qr-code-scam-check",
@@ -451,6 +451,18 @@
       "publishedSlug": "passkeys-plain-english",
       "completedAt": "2026-12-22",
       "reason": "Early review of featured guide due December 29. Added separate actions for user-created and Android-registered passkeys."
+    },
+    {
+      "id": "account-reset-recovery-review",
+      "pillar": "account-safety",
+      "workingTitle": "Review preventive account recovery sequencing",
+      "readerQuestion": "How do I replace recovery details without losing access?",
+      "priority": 95,
+      "status": "published",
+      "targetSlug": "ten-minute-account-safety-reset",
+      "publishedSlug": "ten-minute-account-safety-reset",
+      "completedAt": "2026-12-25",
+      "reason": "Completed early evidence review and recorded recovery-sequencing correction."
     }
   ]
 }

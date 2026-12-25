@@ -391,3 +391,6 @@
 {"at":"2026-12-22T11:49:02.179Z","type":"remote-operator","status":"held-before-api","queueItem":null,"reason":"no-queue-item","researchSources":[],"reservedCostUsd":0}
 {"at":"2026-12-23T11:39:13.607Z","type":"remote-operator","status":"held-before-api","queueItem":null,"reason":"no-queue-item","researchSources":[],"reservedCostUsd":0}
 {"at":"2026-12-24T11:43:13.613Z","type":"remote-operator","status":"held-before-api","queueItem":null,"reason":"no-queue-item","researchSources":[],"reservedCostUsd":0}
+{"at":"2026-12-25T08:53:33.495Z","type":"editorial-cycle","status":"awaiting-deployment-verification","article":"ten-minute-account-safety-reset","apiCostUsd":0,"primarySourcesChecked":4,"overdueReviews":0,"activeExperiments":0,"correctionRecorded":true,"sourceNote":"CISA retrieval unavailable; provider sources substituted. Availability alone does not prove broken links.","next":"Review QR code guide before December 30; keep audience measurements unknown pending confirmation."}
+{"at":"2026-12-25T08:53:34.039Z","type":"cycle","status":"started"}
+{"at":"2026-12-25T08:53:34.934Z","type":"cycle","status":"verified","summary":"Content, tests, build, and rendered output passed."}
